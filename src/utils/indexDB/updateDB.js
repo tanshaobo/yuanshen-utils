@@ -12,12 +12,12 @@ const updateData = (db, storeName, data) => {
     .objectStore(storeName) // 仓库对象
     .put(data);
 
-    request.onsuccess = function () {
+    request.onsuccess = () => {
       console.log("数据更新成功");
       resolve('更新成功')
     };
 
-    request.onerror = function () {
+    request.onerror = () => {
       console.log("数据更新失败");
     };
   })

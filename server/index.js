@@ -1,6 +1,5 @@
 const Fastify = require('fastify')
 const multipart = require('@fastify/multipart')
-const path = require('path')
 
 const roleRoutes = require('./routes/role')
 const uploadRoutes = require('./routes/upload')

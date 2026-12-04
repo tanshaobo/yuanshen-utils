@@ -18,11 +18,11 @@ const getDataByKey = (db, storeName, key) => {
     var objectStore = transaction.objectStore(storeName); // 仓库对象
     var request = objectStore.get(key); // 通过主键获取数据
 
-    request.onerror = function (event) {
+    request.onerror = (event) => {
       console.log("事务失败");
     };
 
-    request.onsuccess = function (event) {
+    request.onsuccess = (event) => {
       console.log("主键查询结果: ", request.result);
       resolve(request.result);
     };

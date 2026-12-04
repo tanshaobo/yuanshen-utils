@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2023-03-04 09:10:34
  * @LastEditors: tanshaobo
- * @LastEditTime: 2023-03-04 16:53:41
+ * @LastEditTime: 2026-10-28 17:41:25
  * @Description: file content
  * @FilePath: \yuanshen-utils\src\utils\indexDB\addData.js
  */
@@ -13,11 +13,11 @@ const addData = (db, storeName, data) => {
     .objectStore(storeName) // 仓库对象
     .add(data);
 
-    request.onsuccess = function (event) {
+    request.onsuccess = (event) => {
       resolve('success')
     };
 
-    request.onerror = function (event) {
+    request.onerror = (event) => {
       reject('error')
     };
   })

@@ -2,16 +2,16 @@
  * @Author: tanshaobo
  * @Date: 2026-09-25 00:00:00
  * @LastEditors: tanshaobo
- * @LastEditTime: 2026-09-25 02:14:50
+ * @LastEditTime: 2026-10-28 17:41:04
  * @Description: 圣遗物潜力分析器：枚举 + 条件过滤 + 概率计算
  * @FilePath: \yuanshen-utils\src\utils\relicAnalyzer.js
  */
 import { subStatTiers, PERCENT_IDS } from '@/config/subStats'
 
-function generateAllocation(M, N) {
+const generateAllocation = (M, N) => {
   const results = []
   const arr = new Array(M).fill(0)
-  function backtrack(remain, idx) {
+  const backtrack = (remain, idx) => {
     if (idx === M - 1) {
       arr[idx] = remain
       results.push([...arr])
@@ -26,7 +26,7 @@ function generateAllocation(M, N) {
   return results
 }
 
-function cartesianProduct(arrays) {
+const cartesianProduct = (arrays) => {
   return arrays.reduce((acc, arr) => {
     if (acc.length === 0) return arr.map((x) => [x])
     const result = []
@@ -39,7 +39,7 @@ function cartesianProduct(arrays) {
   }, [])
 }
 
-function computePath(initial, allocation, tierPicks) {
+const computePath = (initial, allocation, tierPicks) => {
   const finalStats = initial.map((s) => ({ ...s }))
   let pickIdx = 0
   for (let i = 0; i < finalStats.length; i++) {
@@ -54,7 +54,7 @@ function computePath(initial, allocation, tierPicks) {
   return finalStats
 }
 
-function enumAllPaths(initial, upgradeCount) {
+const enumAllPaths = (initial, upgradeCount) => {
   const M = initial.length
   const N = upgradeCount
   if (N === 0) {
@@ -74,7 +74,7 @@ function enumAllPaths(initial, upgradeCount) {
     const tierArrays = alloc.map((k) => {
       if (k === 0) return []
       const arr = []
-      function recur(depth, current) {
+      const recur = (depth, current) => {
         if (depth === k) {
           arr.push([...current])
           return
@@ -103,7 +103,7 @@ function enumAllPaths(initial, upgradeCount) {
   return paths
 }
 
-function matchCondition(path, query) {
+const matchCondition = (path, query) => {
   switch (query.type) {
     case 'count': {
       const times = path.timesPicked[query.statId] || 0
@@ -132,7 +132,7 @@ function matchCondition(path, query) {
   }
 }
 
-function evalOp(a, op, b) {
+const evalOp = (a, op, b) => {
   switch (op) {
     case '>': return a > b
     case '>=': return a >= b
@@ -144,7 +144,7 @@ function evalOp(a, op, b) {
   }
 }
 
-export function analyzeRelic(relic, query) {
+export const analyzeRelic = (relic, query) => {
   const initial = relic.unlockEntry
     ? [...relic.subStats, relic.unlockEntry]
     : [...relic.subStats]
@@ -171,7 +171,7 @@ export function analyzeRelic(relic, query) {
   }
 }
 
-function buildDistribution(paths) {
+const buildDistribution = (paths) => {
   const statIds = [...new Set(paths.flatMap((p) => p.finalStats.map((s) => s.id)))]
   const dist = {}
 
@@ -196,7 +196,7 @@ function buildDistribution(paths) {
   return dist
 }
 
-export function getMaxUpgradeCount(initialStatsCount, isThree = false) {
+export const getMaxUpgradeCount = (initialStatsCount, isThree = false) => {
   return isThree ? 4 : 5
 }
 

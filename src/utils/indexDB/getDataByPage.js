@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2023-03-04 10:09:17
  * @LastEditors: tanshaobo
- * @LastEditTime: 2023-03-04 10:27:17
+ * @LastEditTime: 2026-10-28 17:43:05
  * @Description: file content
  * @FilePath: \yuanshen-utils\src\utils\indexDB\getDataByPage.js
  */
@@ -37,7 +37,7 @@ const getDataByPage = (
     }else{
       request = store.openCursor();
     }
-    request.onsuccess = function (e) {
+    request.onsuccess = (e) => {
       var cursor = e.target.result;
       if (page > 1 && advanced) {
         advanced = false;
@@ -61,7 +61,7 @@ const getDataByPage = (
         resolve(list)
       }
     };
-    request.onerror = function (e) {};
+    request.onerror = (e) => {};
   })
   }
 

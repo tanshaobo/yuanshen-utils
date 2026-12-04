@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2023-03-03 20:06:48
  * @LastEditors: tanshaobo
- * @LastEditTime: 2023-03-04 16:30:17
+ * @LastEditTime: 2026-10-28 17:41:19
  * @Description: file content
  * @FilePath: \yuanshen-utils\src\utils\indexDB\openDB.js
  */
@@ -25,15 +25,15 @@ const openDB = (dbName, storeName, version = 1) => {
     // 打开数据库，若没有则会创建
     const request = indexedDB.open(dbName, version);
     // 数据库打开成功回调
-    request.onsuccess = function (event) {
+    request.onsuccess = (event) => {
       db = event.target.result; // 数据库对象
       resolve(db);
     };
     // 数据库打开失败的回调
-    request.onerror = function (event) {
+    request.onerror = (event) => {
     };
     // 数据库有更新时候的回调
-    request.onupgradeneeded = function (event) {
+    request.onupgradeneeded = (event) => {
       // 数据库创建或升级的时候会触发
       db = event.target.result; // 数据库对象
       var objectStore;

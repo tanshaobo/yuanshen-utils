@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2025-07-01 21:36:58
  * @LastEditors: tanshaobo
- * @LastEditTime: 2026-01-26 00:25:25
+ * @LastEditTime: 2026-10-27 22:27:58
  * @Description: 圣遗物
  * @FilePath: \yuanshen-utils\src\config\relics.js
  */
@@ -494,36 +494,18 @@ const relics = [
       }
   },
   {
-        id:'038',
-        title: "深廊终曲",
-      filter: [ "伤害加成" ],
-      list1: {
-          key: "2件套",
-          value: "获得15%冰元素伤害加成。"
-      },
-      list2: {
-          key: "4件套",
-          value: "装备者的元素能量为0时，普通攻击造成的伤害提升60%，元素爆发造成的伤害提升60%。装备者的普通攻击造成伤害后，上述元素爆发伤害提升效果将失效6秒；装备者的元素爆发造成伤害后，上述普通攻击伤害提升效果将失效6秒。角色处于队伍后台也能触发。"
-      }
-  },
-  
-
- 
-  
- 
-  
- 
-  
-  
-  
- 
- 
-  
- 
-  
-  
-  
-  
+    id: '038',
+    title: '深廊终曲',
+    filter: ['伤害加成'],
+    list1: {
+      key: '2件套',
+      value: '获得15%冰元素伤害加成。'
+    },
+    list2: {
+      key: '4件套',
+      value: '装备者的元素能量为0时，普通攻击造成的伤害提升60%，元素爆发造成的伤害提升60%。装备者的普通攻击造成伤害后，上述元素爆发伤害提升效果将失效6秒；装备者的元素爆发造成伤害后，上述普通攻击伤害提升效果将失效6秒。角色处于队伍后台也能触发。'
+    }
+  }
 ]
 
 import { relics as MengDeRelicsList, instanceData as MengDeInstance } from './Area/MengDe/relics'
@@ -591,4 +573,3 @@ export const partsList = [
         label: '理之冠',
     }
   ]
-

@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2025-09-28 01:03:41
  * @LastEditors: tanshaobo
- * @LastEditTime: 2026-09-25 03:09:58
+ * @LastEditTime: 2026-10-28 10:21:08
  * @Description: 词条
  * @FilePath: \yuanshen-utils\src\config\stats.js
  */
@@ -102,9 +102,10 @@ const partsMainStats = {
   circlet: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12],
 }
 
-export function getMainStatsByPart(partId) {
+export const getMainStatsByPart= (partId) => {
   const ids = partsMainStats[partId] || []
   return baseStats.filter((s) => ids.includes(s.id))
 }
+const subStatsPool = baseStats.filter((s) => s.id <= 10)
 
-export { partsList, partsMainStats }
+export { partsList, partsMainStats, subStatsPool }

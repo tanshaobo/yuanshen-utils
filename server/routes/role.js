@@ -22,7 +22,7 @@ const roleSummary = (role) => ({
   header: role.header || ''
 })
 
-module.exports = async function roleRoutes(app) {
+module.exports = async (app) => {
   app.post('/roles', async (request, reply) => {
     const parsed = roleSchema.safeParse(request.body)
     if (!parsed.success) {

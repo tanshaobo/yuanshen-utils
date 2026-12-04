@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2026-09-25 00:00:00
  * @LastEditors: tanshaobo
- * @LastEditTime: 2026-10-01 03:21:06
+ * @LastEditTime: 2026-10-28 17:41:16
  * @Description: 圣遗物副词条 —— 顶层预计算缓存所有可能值
  * @FilePath: \yuanshen-utils\src\config\subStats.js
  */
@@ -68,14 +68,14 @@ const VALUE_SET_CACHE = {}
   })
 })()
 
-export function getAllPossibleValues(statId, times) {
+export const getAllPossibleValues = (statId, times) => {
   const bucket = POSSIBLE_VALUE_CACHE[statId]
   if (!bucket) return []
   const clamped = Math.min(Math.max(times, 0), MAX_PRECOMPUTE_TIMES)
   return bucket[clamped] ?? []
 }
 
-export function getAllTieredValues(statId, maxTimes) {
+export const getAllTieredValues = (statId, maxTimes) => {
   const full = TIERED_VALUE_CACHE[statId]?.[MAX_PRECOMPUTE_TIMES]
   if (!full) return []
   const clamped = Math.min(Math.max(maxTimes, 0), MAX_PRECOMPUTE_TIMES)
@@ -83,13 +83,13 @@ export function getAllTieredValues(statId, maxTimes) {
   return full.filter((item) => item.tier <= clamped)
 }
 
-export function getRange(statId, times) {
+export const getRange = (statId, times) => {
   const values = getAllPossibleValues(statId, times)
   if (!values.length) return { min: 0, max: 0 }
   return { min: values[0], max: values[values.length - 1] }
 }
 
-export function inferUpgradeCount(statId, currentValue) {
+export const inferUpgradeCount = (statId, currentValue) => {
   const bucket = POSSIBLE_VALUE_CACHE[statId]
   const setBucket = VALUE_SET_CACHE[statId]
   if (!bucket) return { possibleCounts: {}, suggestedRange: '无法匹配' }
@@ -116,6 +116,16 @@ export function inferUpgradeCount(statId, currentValue) {
     possibleCounts: result,
     suggestedRange: matched.length ? `${Math.min(...matched)}~${Math.max(...matched)} 次` : '无法匹配',
   }
+}
+
+export const formatValue = (statId, val) => {
+  if (val === null || val === undefined || val === '') return ''
+  const isPercent = PERCENT_IDS.includes(statId)
+  const oneDecimal = +(Math.round(val * 10) / 10).toFixed(2)
+  const exact = +val.toFixed(2)
+  const decimals = oneDecimal === exact ? 1 : 2
+  const display = val.toFixed(decimals)
+  return `${display}${isPercent ? '%' : ''}`
 }
 
 export { subStatTiers, PERCENT_IDS, POSSIBLE_VALUE_CACHE, VALUE_SET_CACHE }

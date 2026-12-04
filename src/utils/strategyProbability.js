@@ -1,4 +1,4 @@
-function compare(val, op, threshold) {
+const compare = (val, op, threshold) => {
   if (val === undefined || val === null) return false
   if (op === '>') return val > threshold
   if (op === '=') return val === threshold
@@ -6,7 +6,7 @@ function compare(val, op, threshold) {
   return false
 }
 
-function binom(n, k) {
+const binom = (n, k) => {
   if (k < 0 || k > n) return 0
   if (k === 0 || k === n) return 1
   let result = 1
@@ -14,7 +14,7 @@ function binom(n, k) {
   return Math.round(result)
 }
 
-function calcSingleTargetProb(op, threshold, currentAlloc, remaining, totalSlots) {
+const calcSingleTargetProb = (op, threshold, currentAlloc, remaining, totalSlots) => {
   const p = 1 / totalSlots
   let prob = 0
   for (let i = 0; i <= remaining; i++) {
@@ -26,7 +26,7 @@ function calcSingleTargetProb(op, threshold, currentAlloc, remaining, totalSlots
   return prob
 }
 
-function calcDualTargetProb(rule, currentAllocA, currentAllocB, remaining, totalSlots) {
+const calcDualTargetProb = (rule, currentAllocA, currentAllocB, remaining, totalSlots) => {
   const pTarget = 1 / totalSlots
   const pOther = (totalSlots - 2) / totalSlots
   let prob = 0
@@ -46,7 +46,7 @@ function calcDualTargetProb(rule, currentAllocA, currentAllocB, remaining, total
   return prob
 }
 
-export function calcStrategyProbability(rule, totalMax, currentAlloc, remainingSlots, totalSlots) {
+export const calcStrategyProbability = (rule, totalMax, currentAlloc, remainingSlots, totalSlots) => {
   if (remainingSlots < 0) return 0
   const totalCurrent = [...currentAlloc.values()].reduce((s, c) => s + c, 0)
   if (totalCurrent > totalMax) return 0
@@ -68,7 +68,7 @@ export function calcStrategyProbability(rule, totalMax, currentAlloc, remainingS
   return calcDualTargetProb(rule, allocA, allocB, remainingSlots, totalSlots)
 }
 
-export function calcAllStrategies(strategyList, context) {
+export const calcAllStrategies = (strategyList, context) => {
   const { totalMax, currentAlloc, remainingSlots, totalSlots } = context
   return strategyList.map((rule) => {
     const isComplete = rule.targetA && rule.opA && rule.thresholdA !== null && rule.thresholdA !== undefined

@@ -19,12 +19,12 @@ const deleteByKey = (db, storeName, id) => {
     .objectStore(storeName)
     .delete(id);
 
-    request.onsuccess = function () {
+    request.onsuccess = () => {
       console.log("数据删除成功");
       resolve('删除成功')
     };
 
-    request.onerror = function () {
+    request.onerror = () => {
       console.log("数据删除失败");
       reject('删除失败')
     };

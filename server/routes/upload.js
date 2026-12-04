@@ -1,7 +1,7 @@
 const path = require('path')
 const fs = require('../utils/fileStore')
 
-module.exports = async function uploadRoutes(app) {
+module.exports = async (app) => {
   app.post('/upload/header', async (request, reply) => {
     const data = await request.file()
     if (!data) {
