@@ -134,8 +134,8 @@
 <script setup>
 import { reactive, computed, watch, nextTick, onMounted } from 'vue'
 import { relicsList, partsList } from '@/config/relics'
-import { getMainStatsByPart, subStatsPool } from '@/config/stats'
-import { getAllPossibleValues, formatValue } from '@/config/subStats'
+import { getMainStatsByPart, subStatsPool } from '@/config/stat/stats'
+import { getAllPossibleValues, formatValue } from '@/config/stat/subStats'
 
 const emit = defineEmits(['update:form'])
 

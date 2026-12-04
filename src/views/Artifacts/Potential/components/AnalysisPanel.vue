@@ -106,8 +106,8 @@ import {
   inferUpgradeCount,
   getRange,
   formatValue
-} from '@/config/subStats'
-import { subStatsPool } from '@/config/stats'
+} from '@/config/stat/subStats'
+import { subStatsPool } from '@/config/stat/stats'
 
 const props = defineProps({
   form: { type: Object, required: true }

@@ -321,7 +321,7 @@
 <script setup>
 import { ref, reactive, toRefs } from 'vue'
 import { ElementalList } from '@/config/Elemental'
-import { baseStats } from '@/config/stats'
+import { baseStats } from '@/config/stat/stats'
 import { relicsList } from '@/config/relics'
 import talentMaterial from '@/config/roleTalent'
 import { useRoute, useRouter } from 'vue-router'

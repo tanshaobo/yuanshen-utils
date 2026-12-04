@@ -62,7 +62,7 @@
 import { reactive, toRefs } from 'vue'
 import Grid from '@/components/layout/Grid/index.vue'
 
-import { baseStats } from '@/config/stats'
+import { baseStats } from '@/config/stat/stats'
 import { partsList, relicsList } from '@/config/relics'
 import roleList from '@/config/Role/index'
 import deepCopyObject from '@/utils/deepCopyObject'

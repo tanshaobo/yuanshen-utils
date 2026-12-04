@@ -150,9 +150,10 @@
 import { ref, computed, watch } from 'vue'
 import { ElMessage } from 'element-plus'
 import { Plus, Delete } from '@element-plus/icons-vue'
-import { getAllPossibleValues, inferUpgradeCount, formatValue } from '@/config/subStats'
+import { getAllPossibleValues, inferUpgradeCount, formatValue } from '@/config/stat/subStats'
 import { calcAllStrategies } from '@/utils/strategyProbability'
-import { subStatsPool } from '@/config/stats'
+import { subStatsPool } from '@/config/stat/stats'
+
 const props = defineProps({
   form: { type: Object, required: true }
 })

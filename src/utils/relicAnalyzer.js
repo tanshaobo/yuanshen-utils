@@ -6,7 +6,7 @@
  * @Description: 圣遗物潜力分析器：枚举 + 条件过滤 + 概率计算
  * @FilePath: \yuanshen-utils\src\utils\relicAnalyzer.js
  */
-import { subStatTiers, PERCENT_IDS } from '@/config/subStats'
+import { subStatTiers, PERCENT_IDS } from '@/config/stat/subStats'
 
 const generateAllocation = (M, N) => {
   const results = []
@@ -62,8 +62,8 @@ const enumAllPaths = (initial, upgradeCount) => {
       {
         allocation: new Array(M).fill(0),
         finalStats: initial.map((s) => ({ ...s })),
-        timesPicked: {},
-      },
+        timesPicked: {}
+      }
     ]
   }
 
@@ -134,20 +134,25 @@ const matchCondition = (path, query) => {
 
 const evalOp = (a, op, b) => {
   switch (op) {
-    case '>': return a > b
-    case '>=': return a >= b
-    case '<': return a < b
-    case '<=': return a <= b
-    case '==': return a === b
-    case '!=': return a !== b
-    default: return false
+    case '>':
+      return a > b
+    case '>=':
+      return a >= b
+    case '<':
+      return a < b
+    case '<=':
+      return a <= b
+    case '==':
+      return a === b
+    case '!=':
+      return a !== b
+    default:
+      return false
   }
 }
 
 export const analyzeRelic = (relic, query) => {
-  const initial = relic.unlockEntry
-    ? [...relic.subStats, relic.unlockEntry]
-    : [...relic.subStats]
+  const initial = relic.unlockEntry ? [...relic.subStats, relic.unlockEntry] : [...relic.subStats]
   const upgradeCount = relic.remainingUpgrade
 
   const paths = enumAllPaths(initial, upgradeCount)
@@ -156,7 +161,7 @@ export const analyzeRelic = (relic, query) => {
   if (!query) {
     return {
       totalCombinations: total,
-      distribution: buildDistribution(paths),
+      distribution: buildDistribution(paths)
     }
   }
 
@@ -167,7 +172,7 @@ export const analyzeRelic = (relic, query) => {
     matchedCombinations: matched.length,
     probability: +(matched.length / total).toFixed(4),
     probabilityPercent: `${((matched.length / total) * 100).toFixed(2)}%`,
-    distribution: buildDistribution(matched),
+    distribution: buildDistribution(matched)
   }
 }
 
@@ -189,7 +194,7 @@ const buildDistribution = (paths) => {
       .map(([value, count]) => ({
         value,
         count,
-        prob: +(count / total).toFixed(4),
+        prob: +(count / total).toFixed(4)
       }))
   }
 
