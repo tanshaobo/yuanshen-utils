@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 00:27:28
+ * @Description:
+ * @FilePath: \yuanshen-utils\.cz-config.js
+ */
 // Agent commit 流程约定：
 // 默认输出 cz 交互步骤表（type/scope/subject/body/breaking），body 每行末尾用 | 换行
 // 如需命令行 git commit 方式，由用户明确指定

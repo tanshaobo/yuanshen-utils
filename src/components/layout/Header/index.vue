@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-02-02 23:12:41
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\components\layout\Header\index.vue
+ */
 <template>
   <section class="header">
     <el-breadcrumb>

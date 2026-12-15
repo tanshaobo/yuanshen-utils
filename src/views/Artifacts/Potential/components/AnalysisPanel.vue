@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2026-12-05 00:04:03
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 02:18:52
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\views\Artifacts\Potential\components\AnalysisPanel.vue
+ */
 <template>
   <el-divider content-position="left">目标指标分析</el-divider>
 

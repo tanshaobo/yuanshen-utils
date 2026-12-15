@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2023-03-04 14:16:24
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 00:04:03
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\utils\indexDB\updateDB.js
+ */
 /**
  * 更新数据
  * @param {object} db 数据库实例

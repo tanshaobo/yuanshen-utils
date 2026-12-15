@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2025-06-04 01:51:47
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\views\Algorithm\AlgorithmList\index.vue
+ */
 <template>
   <el-form :model="formData" inline>
     <el-form-item>

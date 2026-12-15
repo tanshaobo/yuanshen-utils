@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2026-02-02 23:12:41
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-02-02 23:12:41
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\config\Role\埃洛伊.js
+ */
 const role = {
   "id":"0039",
   "name":"埃洛伊",

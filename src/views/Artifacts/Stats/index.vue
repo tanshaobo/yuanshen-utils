@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2025-06-06 02:56:56
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 02:18:52
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\views\Artifacts\Stats\index.vue
+ */
 <!--
  * @Author: tanshaobo
  * @Date: 2025-06-06 02:43:22

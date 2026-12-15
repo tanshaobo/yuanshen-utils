@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2023-03-31 17:55:53
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\components\layout\SideMenu\components\MenuTree.vue
+ */
 <!--
  * @Author: tanshaobo
  * @Date: 2022-11-18 10:00:38

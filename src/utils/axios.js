@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2022-08-18 01:22:08
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\utils\axios.js
+ */
 import axios from 'axios'
 
 const instance = axios.create({

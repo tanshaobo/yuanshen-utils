@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2026-12-05 00:04:03
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 02:18:52
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\views\Artifacts\Potential\components\StatForm.vue
+ */
 <template>
   <el-form :model="form" label-width="100px">
     <el-row :gutter="20">

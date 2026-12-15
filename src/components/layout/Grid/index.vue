@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2022-08-20 00:43:44
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\components\layout\Grid\index.vue
+ */
 <template>
   <section class="container" ref="box">
     <div class="card-box" v-if="showType == 'card'">

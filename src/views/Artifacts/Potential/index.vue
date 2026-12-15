@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2026-10-01 22:49:47
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 00:27:28
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\views\Artifacts\Potential\index.vue
+ */
 <template>
   <div class="potential">
     <StatForm v-model:form="form" />

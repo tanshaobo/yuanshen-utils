@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2022-08-18 01:22:08
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\components\algorithm\Bubble\index.vue
+ */
 <template>
   <canvas id="canvas" width="500" height="500" ref="canvas"></canvas>
 </template>

@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2026-09-23 02:41:59
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 00:27:28
+ * @Description:
+ * @FilePath: \yuanshen-utils\server\routes\role.js
+ */
 const z = require('zod')
 const fs = require('../utils/fileStore')
 

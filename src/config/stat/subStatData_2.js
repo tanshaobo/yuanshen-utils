@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2026-12-05 02:18:52
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-12-05 02:18:52
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\config\stat\subStatData_2.js
+ */
 // statId 2  防御力%
 // 四档值: [5.1, 5.83, 6.56, 7.29]
 // t = 强化次数（0 = 零次即四档值本身，1~5 为累计 t 次强化后的所有可能值）

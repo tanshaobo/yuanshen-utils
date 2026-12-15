@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 02:27:37
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2026-02-02 23:12:41
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\views\RoleTalent\Index.vue
+ */
 <template>
   <el-row :gutter="20">
     <el-col :span="3" v-for="item in weekData" :key="item.id">

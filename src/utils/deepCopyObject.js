@@ -1,3 +1,11 @@
+/*
+ * @Author: tanshaobo
+ * @Date: 2022-08-18 01:22:08
+ * @LastEditors: tanshaobo
+ * @LastEditTime: 2022-08-18 01:22:08
+ * @Description:
+ * @FilePath: \yuanshen-utils\src\utils\deepCopyObject.js
+ */
 /**
  * @Author tanshaobo
  * @Date 2022-02-17 14:46:37

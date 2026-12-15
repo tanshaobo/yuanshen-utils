@@ -1,3 +1,6 @@
+/* * @Author: tanshaobo * @Date: 2022-01-27 15:51:23 * @LastEditors: tanshaobo * @LastEditTime:
+2026-12-15 00:00:00 * @Description: * @FilePath: \yuanshen-utils\src\views\Role\Index.vue */
+
 <template>
   <el-form :model="form" inline>
     <el-form-item>
