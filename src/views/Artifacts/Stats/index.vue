@@ -1,16 +1,11 @@
-/*
- * @Author: tanshaobo
- * @Date: 2025-06-06 02:56:56
- * @LastEditors: tanshaobo
- * @LastEditTime: 2026-12-05 02:18:52
- * @Description:
- * @FilePath: \yuanshen-utils\src\views\Artifacts\Stats\index.vue
- */
+/* * @Author: tanshaobo * @Date: 2025-06-06 02:56:56 * @LastEditors: tanshaobo * @LastEditTime:
+2026-12-05 02:18:52 * @Description: * @FilePath: \yuanshen-utils\src\views\Artifacts\Stats\index.vue
+*/
 <!--
  * @Author: tanshaobo
  * @Date: 2025-06-06 02:43:22
  * @LastEditors: tanshaobo
- * @LastEditTime: 2026-01-12 01:33:28
+ * @LastEditTime: 2026-12-16 00:28:48
  * @Description: 词条
  * @FilePath: \yuanshen-utils\src\views\Artifacts\Stats\index.vue
 -->
@@ -35,7 +30,7 @@
         <el-option v-for="item in baseStats" :label="item.desc" :value="item.id"></el-option>
       </el-select>
     </el-form-item>
-    <el-form-item style="width: 232px">
+    <el-form-item>
       <el-select
         v-model="form.deputyStats"
         clearable
@@ -126,6 +121,9 @@ const { baseStatList, checkedRelics, checkStats, currentRoleList } = toRefs(stat
 </script>
 
 <style lang="stylus" scoped>
+.el-form
+  .el-select
+    --el-select-width 220px
 .grid
 :deep(.el-card__body)
   display flex
