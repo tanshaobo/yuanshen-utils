@@ -2,7 +2,7 @@
  * @Author: tanshaobo
  * @Date: 2022-11-18 10:00:38
  * @LastEditors: tanshaobo
- * @LastEditTime: 2026-09-23 00:00:00
+ * @LastEditTime: 2026-12-15 23:23:47
  * @Description: ESLint 8 + airbnb-base 15 升级，补充 Vue 3.4 编译器宏全局声明
  * @FilePath: \yuanshen-utils\.eslintrc.js
  */
@@ -36,6 +36,7 @@ module.exports = {
     sourceType: 'module'
   },
   plugins: ['vue'],
+  rulesdir: ['./eslint-rules'],
   settings: {
     'import/resolver': {
       alias: {
@@ -82,6 +83,16 @@ module.exports = {
     ],
     eqeqeq: 0,
     'vue/no-v-html': 0,
-    'vue/multi-word-component-names': 0
+    'vue/multi-word-component-names': 0,
+    'require-file-header': [
+      'error',
+      {
+        roots: ['src', 'server'],
+        extensions: ['.js', '.vue'],
+        author: 'tanshaobo',
+        projectName: 'yuanshen-utils',
+        wrapPrettierIgnore: true
+      }
+    ]
   }
 }
